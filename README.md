@@ -2,6 +2,12 @@
 
 [中文](README.zh.md) | [English](README.md)
 
+![OS Ubuntu](https://img.shields.io/badge/OS-Ubuntu-E95420?logo=ubuntu&logoColor=white)
+![Python 3.11 / 3.12](https://img.shields.io/badge/Python-3.11%20%2F%203.12-3776AB?logo=python&logoColor=white)
+![RealSense D405](https://img.shields.io/badge/RealSense-D405-0068B5?logo=intel&logoColor=white)
+![VR Quest 3](https://img.shields.io/badge/VR-Quest%203-1666C5?logo=meta&logoColor=white)
+![Policy Pi0.5](https://img.shields.io/badge/Policy-Pi0.5-6953B8)
+
 Dobot CRtrainer supports hardware initialization, dual-camera vision, leader-arm or Quest 3 teleoperation, data collection, LeRobot conversion, Pi0.5 training and deployment on a real Dobot CR5A.
 
 The standard setup uses one Dynamixel leader, a CR5A, a PGE-50-26 gripper and two Intel RealSense D405 cameras. Training and inference target one NVIDIA RTX 4090. The policy produces seven absolute action values.

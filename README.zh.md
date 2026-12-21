@@ -2,6 +2,12 @@
 
 [中文](README.zh.md) | [English](README.md)
 
+![OS Ubuntu](https://img.shields.io/badge/OS-Ubuntu-E95420?logo=ubuntu&logoColor=white)
+![Python 3.11 / 3.12](https://img.shields.io/badge/Python-3.11%20%2F%203.12-3776AB?logo=python&logoColor=white)
+![RealSense D405](https://img.shields.io/badge/RealSense-D405-0068B5?logo=intel&logoColor=white)
+![VR Quest 3](https://img.shields.io/badge/VR-Quest%203-1666C5?logo=meta&logoColor=white)
+![Policy Pi0.5](https://img.shields.io/badge/Policy-Pi0.5-6953B8)
+
 Dobot CRtrainer 是面向 Dobot CR5A 的机器人学习项目，覆盖硬件初始化、双目视觉、主从手或 Quest 3 遥操作、数据采集、LeRobot 转换、Pi0.5 训练和真实机械臂推理。
 
 当前标准链路使用单臂 Dynamixel 主手、Dobot CR5A、PGE-50-26 夹爪和两台 Intel RealSense D405。训练与推理针对单张 NVIDIA RTX 4090 配置。策略输出为 7 维绝对动作：
